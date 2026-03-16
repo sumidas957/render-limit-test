@@ -176,8 +176,10 @@ services:
   startCommand: npm start
   plan: free
 
-- type: static
+- type: web
   name: service-26
+  runtime: node
   rootDir: service-26
-  staticPublishPath: .
+  buildCommand: npm install
+  startCommand: npm start
   plan: free
