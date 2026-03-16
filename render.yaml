@@ -1,0 +1,169 @@
+services:
+- type: web
+  name: service-01
+  runtime: node
+  rootDir: service-01
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-02
+  runtime: node
+  rootDir: service-02
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-03
+  runtime: node
+  rootDir: service-03
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-04
+  runtime: node
+  rootDir: service-04
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-05
+  runtime: node
+  rootDir: service-05
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-06
+  runtime: node
+  rootDir: service-06
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-07
+  runtime: node
+  rootDir: service-07
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-08
+  runtime: node
+  rootDir: service-08
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-09
+  runtime: node
+  rootDir: service-09
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-10
+  runtime: node
+  rootDir: service-10
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-11
+  runtime: node
+  rootDir: service-11
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-12
+  runtime: node
+  rootDir: service-12
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-13
+  runtime: node
+  rootDir: service-13
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-14
+  runtime: node
+  rootDir: service-14
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-15
+  runtime: node
+  rootDir: service-15
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-16
+  runtime: node
+  rootDir: service-16
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-17
+  runtime: node
+  rootDir: service-17
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-18
+  runtime: node
+  rootDir: service-18
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-19
+  runtime: node
+  rootDir: service-19
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-20
+  runtime: node
+  rootDir: service-20
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-21
+  runtime: node
+  rootDir: service-21
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-22
+  runtime: node
+  rootDir: service-22
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-23
+  runtime: node
+  rootDir: service-23
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
+- type: web
+  name: service-24
+  runtime: node
+  rootDir: service-24
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
