@@ -175,3 +175,11 @@ services:
   buildCommand: npm install
   startCommand: npm start
   plan: free
+
+- type: web
+  name: service-26
+  runtime: node
+  rootDir: service-26
+  buildCommand: npm install
+  startCommand: npm start
+  plan: free
